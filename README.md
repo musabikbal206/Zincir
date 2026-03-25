@@ -1,0 +1,2 @@
+# Zincir
+Zinciri Kırma
